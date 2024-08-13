@@ -1,6 +1,15 @@
 # Quelques petites précisions  
 
-## Héritage  
+## Encapsulation  
+   
+À proprement dit, l'encapsulation c'est la protection des données d'une classe pour qu'elles ne soient accessibles qu'au sein de la classe elle-même.  
+On les protège en rendant les variables de la classe privées (protégées) en utilisant les double underscores (__). Pour qu'on ait accès à ces attributs, on va utiliser les accesseurs : getters (pour récupérer) et setters (pour changer les valeurs).    
+Cela va permettre de manipuler et de modifier les attributs à l'extérieur de la classe sans que ça n'affecte ceux à l'intérieur de la classe.  
+C'est favorable à un code sur lequel plusieurs développeurs travaillent.   
+Dans le TP 7, je l'ai mis en pratique au niveau ...
+
+## Héritage 
+ 
 Je ne l'ai pas implémenté dans le TP 7. Je vais juste détailler ce que je sais du fonctionnement de l'héritage en programmation orientée objet.  
 L'héritage permet de ne pas se répéter, donc d'avoir les mêmes propriétés que la classe parent. Il existe plusieurs niveaux d'héritage :   
 1. **Héritage à un seul niveau** : cela veut dire qu'on a juste la classe enfant qui hérite directement de la classe parent.  
