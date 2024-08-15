@@ -8,6 +8,10 @@ Cela va permettre de manipuler et de modifier les attributs à l'extérieur de l
 C'est favorable à un code sur lequel plusieurs développeurs travaillent.   
 Dans le TP 7, je l'ai mis en pratique au niveau ...
 
+## Surcharge de méthodes  
+
+Communément encore appelée le polymorphisme, ici il est possible d'écraser la méthode de la classe parente en la redéfinissant. Mais dans le cas du TP7, j'ai juste fait quelques surcharges d'opérations.     
+
 ## Héritage 
  
 Je ne l'ai pas implémenté dans le TP 7. Je vais juste détailler ce que je sais du fonctionnement de l'héritage en programmation orientée objet.  
