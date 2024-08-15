@@ -3,7 +3,7 @@
 ## Encapsulation  
    
 À proprement dit, l'encapsulation c'est la protection des données d'une classe pour qu'elles ne soient accessibles qu'au sein de la classe elle-même.  
-On les protège en rendant les attributs de la classe privées (protégées) en utilisant les double underscores (__). Pour qu'on ait accès à ces attributs, on va utiliser les accesseurs : getters (pour récupérer) et setters (pour changer les valeurs).    
+On les protège en rendant les attributs de la classe privées (protégées) en utilisant les double underscores (__). Pour qu'on ait accès à ces attributs, on va utiliser les **accesseurs** et les **mutateurs**  : getters (pour récupérer) et setters (pour changer les valeurs).    
 Cela va permettre de manipuler et de modifier les attributs à l'extérieur de la classe sans que ça n'affecte ceux à l'intérieur de la classe.  
 C'est favorable à un code sur lequel plusieurs développeurs travaillent.   
 Dans le TP 7, je l'ai mis en pratique au niveau ...
