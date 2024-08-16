@@ -29,6 +29,8 @@ L'héritage permet de ne pas se répéter, donc d'avoir les mêmes propriétés 
 
 [DEMO](https://youtu.be/P0GD5IGpuN8?si=zrHO3ebBSVf_tfeH)   
 
-## lien pour GitHub
+## lien pour GitHub  
+pour valider cette compétence.    
+PROJET-4_ Utiliser un gestionnaire de code source pour centraliser le code sur un repository commun
 
-[github](https://github.com/He202120/Dev-III-Group-2TL1-7)
+[github](https://github.com/He202120/Dev-III-Group-2TL1-7)  
