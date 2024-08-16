@@ -21,7 +21,8 @@ L'héritage permet de ne pas se répéter, donc d'avoir les mêmes propriétés 
 3. **Héritage multiple** : ici, une classe peut hériter de plusieurs autres classes à la fois.    
 
 ## lien pour le tableau Excel    
-https://ephec-my.sharepoint.com/:x:/g/personal/he202047_students_ephec_be/ERPw2QtugbFAvlYJvSe4BpkBCUGkOMv9xpBt10KUQBS_vQ?email=v.vandenschrieck%40ephec.be&e=NAvhDx&nav=MTVfe0E0MTM1OTg5LTU3NUQtNEQ0Ri1BQzg3LUYwNTM1NDE3MzUxOX0
+
+[Excel](https://ephec-my.sharepoint.com/:x:/g/personal/he202047_students_ephec_be/ERPw2QtugbFAvlYJvSe4BpkBCUGkOMv9xpBt10KUQBS_vQ?email=v.vandenschrieck%40ephec.be&e=NAvhDx&nav=MTVfe0E0MTM1OTg5LTU3NUQtNEQ0Ri1BQzg3LUYwNTM1NDE3MzUxOX0)
 
 
 ## lien pour la vidéo
